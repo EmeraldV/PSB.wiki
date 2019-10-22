@@ -1,5 +1,5 @@
 TUTORIAL 4
-DATA LINK CONTROL
+## DATA LINK CONTROL
 1. What is the purpose of flow control? State two flow control techniques.
 2. Consider a data communication link that uses a sliding window flow control with a
 window size of 5 and a 3-bit sequence number (0-7). Draw the sliding window when the
