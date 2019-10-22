@@ -1,4 +1,4 @@
-TUTORIAL 1 
+### TUTORIAL 1 
 ## DC AND NETWORKING OVERVIEW 
 
 1. Describe each of the components of a communication model. 
