@@ -1,7 +1,7 @@
 ### TUTORIAL 1 
 ## DC AND NETWORKING OVERVIEW 
 
-# 1. Describe each of the components of a communication model. 
+1. Describe each of the components of a communication model. 
 	Source: Where the data is generated from	
 	Transmitter: converts the data into transmittable signals
 	Transmission: Transfers the data from sender to recipient	
