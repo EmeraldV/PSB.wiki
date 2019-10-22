@@ -80,7 +80,7 @@ SMTP
 
 
 
-TUTORIAL 2 
+### TUTORIAL 2 
 ## DATA TRANSMISSION 
 1. Define the following terms: 
 • Direct link: link between devices with no medium
@@ -162,7 +162,7 @@ Short range
 
 
 
-TUTORIAL 3 
+### TUTORIAL 3 
 ## SIGNAL ENCODING TECHNIQUES AND DIGITAL DATA COMMUNICATION TECHNIQUES 
 
 1. Define the following terms. 
@@ -220,7 +220,7 @@ Sliding window
 
 5. Consider the above scenario in Question 3 given that the selective-reject ARQ is used instead. Assume window size of 3.
 
-1TUTORIAL 4
+### TUTORIAL 4
 ## DATA LINK CONTROL
 1. What is the purpose of flow control? State two flow control techniques.
 2. Consider a data communication link that uses a sliding window flow control with a
