@@ -11,9 +11,9 @@
 
 2. List the characteristics of a WAN and a LAN. 
 
-WAN(Wide Area Network) has a large geographical area, partly relies on common carrier circuits
+ WAN(Wide Area Network) has a large geographical area, partly relies on common carrier circuits
 
-LAN(Local Area Network) has a smaller scope compared to WAN, typically found in buildings or small campuses. The data rates of LAN are much higher compared to WAN
+ LAN(Local Area Network) has a smaller scope compared to WAN, typically found in buildings or small campuses. The data rates of LAN are much higher compared to WAN
 
 3. State the reasons why standardized protocol architecture is required? Name two standards. 
 Required for devices to communicate
